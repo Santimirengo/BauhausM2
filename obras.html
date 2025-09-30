@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obras de la Bauhaus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="header__logo">B.</a>
+        <nav class="header__nav">
+            <ul class="nav__list">
+                <li><a href="historia.html" class="nav__link">Historia</a></li>
+                <li><a href="artistas.html" class="nav__link">Artistas</a></li>
+                <li><a href="obras.html" class="nav__link">Obras</a></li>
+            </ul>
+        </nav>
+        <div class="header__actions">
+            <a href="contacto.html" class="btn btn--ghost btn--nav">Contacto</a>
+            <a href="login.html" class="btn btn--primary btn--nav">Login</a>
+        </div>
+        <button class="hamburger" aria-label="Abrir menú">
+            <div class="hamburger__bar"></div>
+            <div class="hamburger__bar"></div>
+            <div class="hamburger__bar"></div>
+        </button>
+    </header>
+
+    <div class="mobile-nav">
+        <ul class="mobile-nav__list">
+            <li class="mobile-nav__item"><a href="historia.html" class="mobile-nav__link">Historia</a></li>
+            <li class="mobile-nav__item"><a href="artistas.html" class="mobile-nav__link">Artistas</a></li>
+            <li class="mobile-nav__item"><a href="obras.html" class="mobile-nav__link">Obras</a></li>
+            <li class="mobile-nav__item"><a href="contacto.html" class="mobile-nav__link">Contacto</a></li>
+            <li class="mobile-nav__item"><a href="login.html" class="mobile-nav__link">Login</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <header class="page-header" style="background-color: var(--c-yellow); color: var(--c-black);">
+            <h1 class="page-header__title">Galería de Obras</h1>
+        </header>
+
+        <section class="gallery-section-wrapper">
+            <div class="gallery-container">
+                <!-- Obra 1: Edificio Bauhaus -->
+                <div class="gallery-item">
+                    <img src="img/Edificio Dessau.jpg" alt="Edificio Bauhaus Dessau por Walter Gropius" class="gallery-item__image">
+                    <div class="gallery-item__overlay">
+                        <h3 class="gallery-item__title">Edificio Bauhaus</h3>
+                        <p class="gallery-item__artist">Walter Gropius</p>
+                    </div>
+                    <div class="gallery-item__details">
+                        <p>El edificio de la Bauhaus en Dessau es un hito de la arquitectura moderna y un icono del funcionalismo.</p>
+                    </div>
+                </div>
+                <!-- Obra 2: Weimar-Haus am Horn -->
+                <div class="gallery-item">
+                    <img src="img/Weimar-Haus am Horn.jpg" alt="Casa Am Horn por Georg Muche" class="gallery-item__image">
+                    <div class="gallery-item__overlay">
+                        <h3 class="gallery-item__title">Haus am Horn</h3>
+                        <p class="gallery-item__artist">Georg Muche</p>
+                    </div>
+                    <div class="gallery-item__details">
+                        <p>La Haus am Horn fue la primera casa construida según los principios de la Bauhaus, diseñada para la exposición de 1923.</p>
+                    </div>
+                </div>
+                <!-- Obra 3: Silla Wassily -->
+                <div class="gallery-item">
+                    <img src="img/Wassily_Chair.jpg" alt="Silla Wassily por Marcel Breuer" class="gallery-item__image">
+                    <div class="gallery-item__overlay">
+                        <h3 class="gallery-item__title">Silla Wassily</h3>
+                        <p class="gallery-item__artist">Marcel Breuer</p>
+                    </div>
+                    <div class="gallery-item__details">
+                        <p>También conocida como Modelo B3, la silla Wassily es famosa por su uso revolucionario de tubos de acero.</p>
+                    </div>
+                </div>
+                <!-- Obra 4: Silla Barcelona -->
+                <div class="gallery-item">
+                    <img src="img/Silla Barcelona.jpeg" alt="Silla Barcelona por Mies van der Rohe" class="gallery-item__image">
+                    <div class="gallery-item__overlay">
+                        <h3 class="gallery-item__title">Silla Barcelona</h3>
+                        <p class="gallery-item__artist">Mies van der Rohe</p>
+                    </div>
+                    <div class="gallery-item__details">
+                        <p>Diseñada para el Pabellón Alemán en la Exposición Internacional de Barcelona de 1929, es un icono del diseño del siglo XX.</p>
+                    </div>
+                </div>
+                <!-- Obra 5: Tetera MT49 -->
+                <div class="gallery-item">
+                    <img src="img/Tetera Marianne Brandt modelo MT 49.jpg" alt="Tetera MT49 por Marianne Brandt" class="gallery-item__image">
+                    <div class="gallery-item__overlay">
+                        <h3 class="gallery-item__title">Tetera MT49</h3>
+                        <p class="gallery-item__artist">Marianne Brandt</p>
+                    </div>
+                    <div class="gallery-item__details">
+                        <p>Un ejemplo perfecto de la estética industrial de la Bauhaus, combinando formas geométricas simples y funcionalidad.</p>
+                    </div>
+                </div>
+                <!-- Obra 6: Lámpara de mesa -->
+                <div class="gallery-item">
+                    <img src="img/Lampara de mesa.jpeg" alt="Lámpara de mesa por Wilhelm Wagenfeld" class="gallery-item__image">
+                    <div class="gallery-item__overlay">
+                        <h3 class="gallery-item__title">Lámpara de mesa</h3>
+                        <p class="gallery-item__artist">Wilhelm Wagenfeld</p>
+                    </div>
+                    <div class="gallery-item__details">
+                        <p>Conocida como la "lámpara Bauhaus", es uno de los diseños más famosos de la escuela, destacando por su simplicidad y materiales industriales.</p>
+                    </div>
+                </div>
+                <!-- Obra 7: Cartel Bauhaus -->
+                <div class="gallery-item">
+                    <img src="img/Cartel de Bauhaus.jpeg" alt="Cartel Bauhaus por Joost Schmidt" class="gallery-item__image">
+                    <div class="gallery-item__overlay">
+                        <h3 class="gallery-item__title">Cartel Bauhaus</h3>
+                        <p class="gallery-item__artist">Joost Schmidt</p>
+                    </div>
+                    <div class="gallery-item__details">
+                        <p>Este cartel para la exposición de la Bauhaus de 1923 es un ejemplo clave de la tipografía y el diseño gráfico de la escuela.</p>
+                    </div>
+                </div>
+                <!-- Obra 8: Composición VIII -->
+                <div class="gallery-item">
+                    <img src="img/Composicion 8 Wassily.jpeg" alt="Composición VIII por Wassily Kandinsky" class="gallery-item__image">
+                    <div class="gallery-item__overlay">
+                        <h3 class="gallery-item__title">Composición VIII</h3>
+                        <p class="gallery-item__artist">Wassily Kandinsky</p>
+                    </div>
+                    <div class="gallery-item__details">
+                        <p>Una de las obras más importantes de Kandinsky de su período en la Bauhaus, explorando la relación entre formas y colores.</p>
+                    </div>
+                </div>
+                <!-- Obra 9: Senecio -->
+                <div class="gallery-item">
+                    <img src="img/Senecio.jpeg" alt="Senecio por Paul Klee" class="gallery-item__image">
+                    <div class="gallery-item__overlay">
+                        <h3 class="gallery-item__title">Senecio</h3>
+                        <p class="gallery-item__artist">Paul Klee</p>
+                    </div>
+                    <div class="gallery-item__details">
+                        <p>Esta obra de Paul Klee muestra su fascinación por el arte tribal y los dibujos infantiles, combinada con su sofisticada teoría del color.</p>
+                    </div>
+                </div>
+                <!-- Obra 10: Cuna -->
+                <div class="gallery-item">
+                    <img src="img/Cuna.jpeg" alt="Cuna por Peter Keler" class="gallery-item__image">
+                    <div class="gallery-item__overlay">
+                        <h3 class="gallery-item__title">Cuna</h3>
+                        <p class="gallery-item__artist">Peter Keler</p>
+                    </div>
+                    <div class="gallery-item__details">
+                        <p>Inspirada en la teoría del color de Kandinsky, esta cuna combina formas geométricas básicas y colores primarios.</p>
+                    </div>
+                </div>
+                 <!-- Obra 11 -->
+                 <div class="gallery-item">
+                    <img src="img/Breuer_chair_2008.jpg" alt="Silla Cesca por Marcel Breuer" class="gallery-item__image">
+                    <div class="gallery-item__overlay">
+                        <h3 class="gallery-item__title">Silla Cesca</h3>
+                        <p class="gallery-item__artist">Marcel Breuer</p>
+                    </div>
+                    <div class="gallery-item__details">
+                        <p>La silla Cesca combina la artesanía tradicional con métodos y materiales industriales, uniendo el mimbre con el acero tubular.</p>
+                    </div>
+                </div>
+                 <!-- Obra 12 -->
+                 <div class="gallery-item">
+                    <img src="img/MODELO M 50.jpg" alt="Modelo M50 por Marianne Brandt" class="gallery-item__image">
+                    <div class="gallery-item__overlay">
+                        <h3 class="gallery-item__title">Modelo M50</h3>
+                        <p class="gallery-item__artist">Marianne Brandt</p>
+                    </div>
+                    <div class="gallery-item__details">
+                        <p>Este cenicero es otro ejemplo de los diseños funcionales y geométricos de Marianne Brandt para objetos cotidianos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <p>&copy; 2025 Proyecto Bauhaus. Creado para Materiales y Procesos II.</p>
+                <div class="footer__socials">
+                    <a href="https://www.instagram.com/bauhaus_archiv/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg class="social-icon" width="28" height="28" viewBox="0 0 28 28" role="img" aria-hidden="true">
+                            <rect class="social-icon__bg" x="2" y="2" width="24" height="24" rx="4" ry="4"/>
+                            <circle class="social-icon__shape" cx="14" cy="14" r="6"/>
+                            <circle class="social-icon__dot" cx="21" cy="7" r="1.5"/>
+                        </svg>
+                    </a>
+                    <a href="https://twitter.com/bauhaus_archiv" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                        <svg class="social-icon" width="28" height="28" viewBox="0 0 28 28" role="img" aria-hidden="true">
+                            <rect class="social-icon__bg" x="2" y="2" width="24" height="24" rx="4" ry="4"/>
+                            <path class="social-icon__shape" d="M9 9l10 10 M9 19l10-10"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.facebook.com/bauhausarchiv" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <svg class="social-icon" width="28" height="28" viewBox="0 0 28 28" role="img" aria-hidden="true">
+                            <rect class="social-icon__bg" x="2" y="2" width="24" height="24" rx="4" ry="4"/>
+                            <path class="social-icon__shape" d="M18 13h-3.5v10h-4V13H8v-4h2.5V7.5c0-2 1-3.5 3.5-3.5h3v4h-3c-.5 0-.5.5-.5 1V9h4l-.5 4z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
